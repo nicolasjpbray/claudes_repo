@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://platform.claude.com/schemas/ant/beta/environment.json
+name: minecraft-builder
+description: Python sandbox with NBT / schematic / imaging libraries for generating Minecraft builds.
+config:
+  type: cloud
+  packages:
+    pip:
+      - nbtlib==2.0.4
+      - litemapy==0.11.0b0
+      - numpy
+      - pillow
+      - opensimplex
+  networking:
+    # Limited: only package registries (for the pip installs above). RCON traffic never leaves
+    # from the sandbox - the runner on your machine talks to your server.
+    type: limited
+    allow_package_managers: true

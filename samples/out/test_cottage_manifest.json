@@ -1,0 +1,78 @@
+{
+  "stats": {
+    "name": "test_cottage",
+    "size_xyz": [
+      11,
+      9,
+      9
+    ],
+    "blocks_set": 435,
+    "non_air_blocks": 299,
+    "palette_size": 15,
+    "top_blocks": [
+      [
+        "minecraft:air",
+        136
+      ],
+      [
+        "minecraft:oak_planks",
+        108
+      ],
+      [
+        "minecraft:cobblestone",
+        63
+      ],
+      [
+        "minecraft:spruce_stairs[facing=south,half=bottom]",
+        44
+      ],
+      [
+        "minecraft:spruce_stairs[facing=north,half=bottom]",
+        44
+      ],
+      [
+        "minecraft:oak_log[axis=y]",
+        16
+      ],
+      [
+        "minecraft:spruce_slab[type=bottom]",
+        11
+      ],
+      [
+        "minecraft:glass_pane[east=true,west=true]",
+        4
+      ],
+      [
+        "minecraft:chain[axis=y]",
+        3
+      ],
+      [
+        "minecraft:chest[facing=east]",
+        1
+      ],
+      [
+        "minecraft:oak_door[facing=north,half=lower,hinge=left]",
+        1
+      ],
+      [
+        "minecraft:red_carpet",
+        1
+      ]
+    ]
+  },
+  "mc_version": "1.21.4",
+  "files": {
+    "schem": "/home/user/minecraft-build-agent/samples/out/test_cottage.schem",
+    "litematic": "/home/user/minecraft-build-agent/samples/out/test_cottage.litematic",
+    "nbt": "/home/user/minecraft-build-agent/samples/out/test_cottage.nbt",
+    "mcfunction": "/home/user/minecraft-build-agent/samples/out/test_cottage.mcfunction",
+    "datapack": "/home/user/minecraft-build-agent/samples/out/test_cottage_datapack.zip",
+    "preview": [
+      "/home/user/minecraft-build-agent/samples/out/previews/test_cottage_top.png",
+      "/home/user/minecraft-build-agent/samples/out/previews/test_cottage_south.png",
+      "/home/user/minecraft-build-agent/samples/out/previews/test_cottage_east.png",
+      "/home/user/minecraft-build-agent/samples/out/previews/test_cottage_iso.png"
+    ],
+    "layers": "/home/user/minecraft-build-agent/samples/out/previews/test_cottage_layers.png"
+  }
+}
